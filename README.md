@@ -5,7 +5,7 @@ An animated solver that shows how a three-line recursive rule produces an expone
 [![CI](https://github.com/GrahlmanMatthew/Towers-Of-Hanoi/actions/workflows/ci.yml/badge.svg)](https://github.com/GrahlmanMatthew/Towers-Of-Hanoi/actions/workflows/ci.yml)
 ![GitHub release](https://img.shields.io/github/v/release/GrahlmanMatthew/Towers-Of-Hanoi)
 
-<!-- Demo GIF goes here — record after running `python -m towers_of_hanoi` and add output/hanoi.gif -->
+![Demo](output/hanoi.gif)
 
 ## How it works
 
@@ -73,7 +73,3 @@ source .venv/bin/activate
 ruff check . && ruff format --check .
 pytest
 ```
-
----
-
-© 2024 Matthew Grahlman. All rights reserved.
