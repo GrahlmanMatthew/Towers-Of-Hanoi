@@ -29,7 +29,5 @@ def test_solve_no_illegal_move(n):
         assert pegs[src], f"Source peg {src} is empty"
         moving = pegs[src][-1]
         if pegs[dst]:
-            assert moving < pegs[dst][-1], (
-                f"Illegal: disk {moving} placed on disk {pegs[dst][-1]}"
-            )
+            assert moving < pegs[dst][-1], f"Illegal: disk {moving} placed on disk {pegs[dst][-1]}"
         pegs[dst].append(pegs[src].pop())

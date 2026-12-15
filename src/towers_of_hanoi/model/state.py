@@ -28,9 +28,7 @@ def apply_move(state: PegState, move: tuple[str, str]) -> PegState:
     source_stack = list(state.pegs[source])
     target_stack = list(state.pegs[target])
     target_stack.append(source_stack.pop())
-    return PegState(
-        pegs={**state.pegs, source: tuple(source_stack), target: tuple(target_stack)}
-    )
+    return PegState(pegs={**state.pegs, source: tuple(source_stack), target: tuple(target_stack)})
 
 
 def is_valid_move(state: PegState, move: tuple[str, str]) -> bool:

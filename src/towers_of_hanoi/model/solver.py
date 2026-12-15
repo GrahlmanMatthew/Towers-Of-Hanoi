@@ -6,7 +6,5 @@ def solve(n: int, source: str, aux: str, target: str) -> list[tuple[str, str]]:
     if n == 0:
         return []
     return (
-        solve(n - 1, source, target, aux)
-        + [(source, target)]
-        + solve(n - 1, aux, source, target)
+        solve(n - 1, source, target, aux) + [(source, target)] + solve(n - 1, aux, source, target)
     )
