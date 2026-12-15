@@ -1,5 +1,5 @@
 APP_NAME = "towers_of_hanoi"
-VERSION = "0.1.0"
+VERSION = "1.0.0"
 
 PEG_NAMES = ("A", "B", "C")
 MAX_DISKS = 10
