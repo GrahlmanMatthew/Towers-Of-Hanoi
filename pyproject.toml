@@ -3,7 +3,7 @@ name = "towers_of_hanoi"
 version = "1.0.0"
 requires-python = ">=3.12"
 dependencies = [
-    "Pillow>=10.0",
+    "Pillow>=13.0.0",
     "numpy>=1.26",
 ]
 
